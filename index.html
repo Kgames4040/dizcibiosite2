@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dızcı | DIZCI — Umut'a Dair Her Şey</title>
+    <meta name="description" content="Dızcı Umut'a dair her şey. kick.com/dizci - discord.gg/dizci">
+    <meta property="og:title" content="Dızcı | DIZCI">
+    <meta property="og:description" content="Dızcı Umut'a dair her şey. kick.com/dizci - discord.gg/dizci">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dizci.com/">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://dizci.com/">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Noise Overlay -->
+    <div class="noise-overlay"></div>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-text">DI<span class="logo-accent">Z</span>CI</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#about" class="nav-link" data-text="Hakkımda">Hakkımda</a>
+                <a href="#channels" class="nav-link" data-text="Kanallar">Kanallar</a>
+                <a href="#gallery" class="nav-link" data-text="Galeri">Galeri</a>
+                <a href="#social" class="nav-link" data-text="Sosyal Medya">Sosyal Medya</a>
+                <a href="#contact" class="nav-link" data-text="İletişim">İletişim</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="#about" class="mobile-link">Hakkımda</a>
+            <a href="#channels" class="mobile-link">Kanallar</a>
+            <a href="#gallery" class="mobile-link">Galeri</a>
+            <a href="#social" class="mobile-link">Sosyal Medya</a>
+            <a href="#contact" class="mobile-link">İletişim</a>
+            <div class="mobile-socials">
+                <a href="https://kick.com/dizci" target="_blank" class="mobile-social-icon" aria-label="Kick">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M1.333 0v24h5.338v-4.622L9.03 17.02l4.148 6.98h5.795l-6.576-10.89 6.12-8.487h-5.647l-6.2 8.85V0z"/></svg>
+                </a>
+                <a href="https://discord.gg/dizci" target="_blank" class="mobile-social-icon" aria-label="Discord">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515A.074.074 0 0 0 15.36 2.9a13.733 13.733 0 0 0-.655 1.306 18.268 18.268 0 0 0-5.487 0A12.36 12.36 0 0 0 8.555 2.9a.077.077 0 0 0-.073-.045 19.736 19.736 0 0 0-4.885 1.515.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-grid"></div>
+            <div class="hero-particles" id="heroParticles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-tag reveal-up">
+                <span class="tag-dot"></span>
+                <span>İçerik Üretici & Yayıncı</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line reveal-up" style="--delay: 0.1s">
+                    <span class="title-word">DIZCI</span>
+                </span>
+                <span class="title-line reveal-up" style="--delay: 0.2s">
+                    <span class="title-word outline">UMUT</span>
+                </span>
+            </h1>
+            <p class="hero-desc reveal-up" style="--delay: 0.3s">
+                Oyun dünyasının enerjik sesi. Canlı yayınlar, eğlenceli içerikler ve muhteşem bir topluluk.
+            </p>
+            <div class="hero-cta reveal-up" style="--delay: 0.4s">
+                <a href="https://kick.com/dizci" target="_blank" class="btn btn-primary" id="heroBtn">
+                    <span class="btn-text">Canlı Yayını İzle</span>
+                    <span class="btn-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </span>
+                </a>
+                <a href="#channels" class="btn btn-outline">
+                    <span class="btn-text">Kanallarım</span>
+                </a>
+            </div>
+            <div class="hero-stats reveal-up" style="--delay: 0.5s">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="50">0</span><span class="stat-suffix">K+</span>
+                    <span class="stat-label">Takipçi</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="1000">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Yayın Saati</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="10">0</span><span class="stat-suffix">K+</span>
+                    <span class="stat-label">Topluluk</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Aşağı Kaydır</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="section-inner">
+            <div class="section-header">
+                <span class="section-tag reveal-up">01 — Hakkımda</span>
+                <h2 class="section-title reveal-up" style="--delay: 0.1s">
+                    Ben <span class="text-accent">Umut</span>,<br>
+                    herkesin tanıdığı <span class="text-accent">Dızcı</span>.
+                </h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-image reveal-up" style="--delay: 0.2s">
+                    <div class="about-image-wrapper">
+                        <img src="foto-profil.jpg" alt="Dızcı Profil fotoğrafı" class="about-real-image" onerror="this.style.display='none'">
+                        <div class="about-image-placeholder">
+                            <div class="placeholder-icon">
+                                <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                            </div>
+                            <span>DIZCI</span>
+                        </div>
+                        <div class="about-image-border"></div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p class="about-paragraph reveal-up" style="--delay: 0.3s">
+                        Merhaba! Ben Umut, internet dünyasında <strong>Dızcı</strong> olarak tanınıyorum. 
+                        Kick.com üzerinden canlı yayınlar yapıyor, YouTube'da içerikler üretiyor ve 
+                        Discord'da harika bir topluluk yönetiyorum.
+                    </p>
+                    <p class="about-paragraph reveal-up" style="--delay: 0.4s">
+                        Enerjim, eğlencem ve samimiyetimle izleyicilerime unutulmaz anlar yaşatmayı 
+                        hedefliyorum. Her yayın yeni bir macera, her video yeni bir hikaye.
+                    </p>
+                    <div class="about-highlights reveal-up" style="--delay: 0.5s">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🎮</div>
+                            <div class="highlight-text">
+                                <strong>Canlı Yayın</strong>
+                                <span>Kick.com/dizci</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🎬</div>
+                            <div class="highlight-text">
+                                <strong>İçerik Üretici</strong>
+                                <span>YouTube Kanalları</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">💬</div>
+                            <div class="highlight-text">
+                                <strong>Topluluk</strong>
+                                <span>Discord.gg/dizci</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee Divider -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>DIZCI</span><span class="marquee-dot">◆</span>
+                <span>UMUT</span><span class="marquee-dot">◆</span>
+                <span>KICK</span><span class="marquee-dot">◆</span>
+                <span>DISCORD</span><span class="marquee-dot">◆</span>
+                <span>YOUTUBE</span><span class="marquee-dot">◆</span>
+                <span>CANLI YAYIN</span><span class="marquee-dot">◆</span>
+                <span>DIZCI</span><span class="marquee-dot">◆</span>
+                <span>UMUT</span><span class="marquee-dot">◆</span>
+                <span>KICK</span><span class="marquee-dot">◆</span>
+                <span>DISCORD</span><span class="marquee-dot">◆</span>
+                <span>YOUTUBE</span><span class="marquee-dot">◆</span>
+                <span>CANLI YAYIN</span><span class="marquee-dot">◆</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- YouTube Channels & Platforms Section -->
+    <section class="section channels" id="channels">
+        <div class="section-inner">
+            <div class="section-header">
+                <span class="section-tag reveal-up">02 — Kanallarım</span>
+                <h2 class="section-title reveal-up" style="--delay: 0.1s">
+                    <span class="text-accent">YouTube</span> Kanallarım
+                </h2>
+                <p class="section-desc reveal-up" style="--delay: 0.2s">
+                    İçeriklerimi takip edebileceğin YouTube kanallarım ve canlı abone sayaçları.
+                </p>
+            </div>
+            <div class="channels-grid">
+                <!-- Channel 1: Dızcı Twitch -->
+                <div class="channel-card reveal-up" style="--delay: 0.2s">
+                    <div class="channel-card-inner">
+                        <div class="channel-card-glow"></div>
+                        <div class="channel-header">
+                            <div class="channel-avatar">
+                                <!-- Profil resmini değiştirmek için dizci-twitch.jpg dosyasını ana dizine ekleyin -->
+                                <img src="dizci-twitch.jpg" alt="Dızcı Twitch" class="channel-avatar-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                                <div class="channel-avatar-placeholder" style="display:none">DT</div>
+                            </div>
+                            <div class="channel-badge">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF0000"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                                YouTube
+                            </div>
+                        </div>
+                        <h3 class="channel-name">Dızcı Twitch</h3>
+                        <p class="channel-handle">@Dizci_Twitch</p>
+                        <div class="channel-stats-row">
+                            <div class="subscriber-counter">
+                                <div class="counter-number" data-channel-id="UCxxxxxxxx1" data-base="52000">
+                                    <span class="counter-value">52.000</span>
+                                </div>
+                                <div class="counter-badge red">
+                                    <span class="live-pulse"></span>
+                                    52K+ ABONE
+                                </div>
+                            </div>
+                        </div>
+                        <a href="https://youtube.com/@Dizci_Twitch" target="_blank" class="channel-link">
+                            <span>Kanala Git</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Channel 2: Dızcı Eray -->
+                <div class="channel-card reveal-up" style="--delay: 0.3s">
+                    <div class="channel-card-inner">
+                        <div class="channel-card-glow"></div>
+                        <div class="channel-header">
+                            <div class="channel-avatar">
+                                <!-- Profil resmini değiştirmek için dizci-eray.jpg dosyasını ana dizine ekleyin -->
+                                <img src="dizci-eray.jpg" alt="Dızcı Eray" class="channel-avatar-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                                <div class="channel-avatar-placeholder" style="display:none">DE</div>
+                            </div>
+                            <div class="channel-badge">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF0000"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                                YouTube
+                            </div>
+                        </div>
+                        <h3 class="channel-name">Dızcı Eray</h3>
+                        <p class="channel-handle">@dizcieray</p>
+                        <div class="channel-stats-row">
+                            <div class="subscriber-counter">
+                                <div class="counter-number" data-channel-id="UCxxxxxxxx2" data-base="9000">
+                                    <span class="counter-value">9.000</span>
+                                </div>
+                                <div class="counter-badge red">
+                                    <span class="live-pulse"></span>
+                                    9K+ ABONE
+                                </div>
+                            </div>
+                        </div>
+                        <a href="https://youtube.com/@dizcieray" target="_blank" class="channel-link">
+                            <span>Kanala Git</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Channel 3: Dızcı Mesi YT -->
+                <div class="channel-card reveal-up" style="--delay: 0.4s">
+                    <div class="channel-card-inner">
+                        <div class="channel-card-glow"></div>
+                        <div class="channel-header">
+                            <div class="channel-avatar">
+                                <!-- Profil resmini değiştirmek için dizci-mesi.jpg dosyasını ana dizine ekleyin -->
+                                <img src="dizci-mesi.jpg" alt="Dızcı Mesi" class="channel-avatar-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                                <div class="channel-avatar-placeholder" style="display:none">DM</div>
+                            </div>
+                            <div class="channel-badge">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF0000"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                                YouTube
+                            </div>
+                        </div>
+                        <h3 class="channel-name">Dızcı Mesi</h3>
+                        <p class="channel-handle">@DizciMesiYT</p>
+                        <div class="channel-stats-row">
+                            <div class="subscriber-counter">
+                                <div class="counter-number" data-channel-id="UCxxxxxxxx3" data-base="740">
+                                    <span class="counter-value">740</span>
+                                </div>
+                                <div class="counter-badge red">
+                                    <span class="live-pulse"></span>
+                                    740+ ABONE
+                                </div>
+                            </div>
+                        </div>
+                        <a href="https://youtube.com/@DizciMesiYT" target="_blank" class="channel-link">
+                            <span>Kanala Git</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Instagram & TikTok Cards -->
+            <div class="channels-grid channels-grid-2col" style="margin-top: 24px;">
+                <!-- Instagram: Dızcı Mesi -->
+                <div class="channel-card reveal-up" style="--delay: 0.2s">
+                    <div class="channel-card-inner">
+                        <div class="channel-card-glow"></div>
+                        <div class="channel-header">
+                            <div class="channel-avatar">
+                                <!-- Profil resmini değiştirmek için dizci-mesi-ig.jpg dosyasını ana dizine ekleyin -->
+                                <img src="dizci-mesi-ig.jpg" alt="Dızcı Mesi Instagram" class="channel-avatar-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                                <div class="channel-avatar-placeholder" style="display:none">DM</div>
+                            </div>
+                            <div class="channel-badge" style="--badge-color: #E4405F">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="#E4405F"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558a5.898 5.898 0 0 0 2.126-1.384 5.86 5.86 0 0 0 1.384-2.126c.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913a5.89 5.89 0 0 0-1.384-2.126A5.847 5.847 0 0 0 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227a3.81 3.81 0 0 1-.899 1.382 3.744 3.744 0 0 1-1.38.896c-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421a3.716 3.716 0 0 1-1.379-.899 3.644 3.644 0 0 1-.9-1.38c-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 1 0 0-12.324zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405a1.441 1.441 0 1 1-2.882 0 1.441 1.441 0 0 1 2.882 0z"/></svg>
+                                Instagram
+                            </div>
+                        </div>
+                        <h3 class="channel-name">Dızcı Mesi</h3>
+                        <p class="channel-handle">@DizciMesi</p>
+                        <div class="channel-stats-row">
+                            <div class="subscriber-counter">
+                                <div class="counter-badge purple">
+                                    47K+ TAKİPÇİ
+                                </div>
+                            </div>
+                        </div>
+                        <a href="https://instagram.com/DizciMesi" target="_blank" class="channel-link">
+                            <span>Hesaba Git</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- TikTok: Eray Kesit -->
+                <div class="channel-card reveal-up" style="--delay: 0.3s">
+                    <div class="channel-card-inner">
+                        <div class="channel-card-glow"></div>
+                        <div class="channel-header">
+                            <div class="channel-avatar">
+                                <!-- Profil resmini değiştirmek için eray-kesit-tt.jpg dosyasını ana dizine ekleyin -->
+                                <img src="eray-kesit-tt.jpg" alt="Eray Kesit TikTok" class="channel-avatar-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                                <div class="channel-avatar-placeholder" style="display:none">EK</div>
+                            </div>
+                            <div class="channel-badge" style="--badge-color: #00F2EA">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="#00F2EA"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+                                TikTok
+                            </div>
+                        </div>
+                        <h3 class="channel-name">Eray Kesit</h3>
+                        <p class="channel-handle">@eray.kesit</p>
+                        <div class="channel-stats-row">
+                            <div class="subscriber-counter">
+                                <div class="counter-badge purple">
+                                    3500+ TAKİPÇİ
+                                </div>
+                            </div>
+                        </div>
+                        <a href="https://tiktok.com/@eray.kesit" target="_blank" class="channel-link">
+                            <span>Hesaba Git</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+        <div class="section-inner">
+            <div class="section-header">
+                <span class="section-tag reveal-up">03 — Galeri</span>
+                <h2 class="section-title reveal-up" style="--delay: 0.1s">
+                    Anlık <span class="text-accent">Kareler</span>
+                </h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-item-large reveal-up" style="--delay: 0.2s">
+                    <img src="yayin-ani.jpg" alt="Yayın Anı" class="gallery-image" onerror="this.style.display='none'">
+                    <div class="gallery-placeholder" style="--hue: 170">
+                        <span>📸 Yayın Anı</span>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Canlı Yayın Sahne Arkası</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" style="--delay: 0.3s">
+                    <img src="gaming.jpg" alt="Gaming" class="gallery-image" onerror="this.style.display='none'">
+                    <div class="gallery-placeholder" style="--hue: 190">
+                        <span>🎮 Gaming</span>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Turnuva Anı</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" style="--delay: 0.35s">
+                    <img src="setup.jpg" alt="Setup" class="gallery-image" onerror="this.style.display='none'">
+                    <div class="gallery-placeholder" style="--hue: 160">
+                        <span>🎭 Setup</span>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Yayın Setup'ım</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" style="--delay: 0.4s">
+                    <img src="topluluk.jpg" alt="Topluluk" class="gallery-image" onerror="this.style.display='none'">
+                    <div class="gallery-placeholder" style="--hue: 180">
+                        <span>👥 Topluluk</span>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Topluluk Etkinliği</span>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-wide reveal-up" style="--delay: 0.45s">
+                    <img src="ozel-an.jpg" alt="Özel An" class="gallery-image" onerror="this.style.display='none'">
+                    <div class="gallery-placeholder" style="--hue: 175">
+                        <span>🏆 Özel An</span>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Milestone Kutlaması</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sosyal Medya Hesaplarım Section -->
+    <section class="section social" id="social">
+        <div class="section-inner">
+            <div class="section-header center">
+                <span class="section-tag reveal-up">04 — Sosyal Medya</span>
+                <h2 class="section-title reveal-up" style="--delay: 0.1s">
+                    Sosyal Medya <span class="text-accent">Hesaplarım</span>
+                </h2>
+                <p class="section-desc reveal-up" style="--delay: 0.2s">
+                    Tüm platformlarda beni bulabilirsin. Hadi aramıza katıl!
+                </p>
+            </div>
+            <div class="social-grid">
+                <!-- KICK - Dizci -->
+                <a href="https://kick.com/dizci" target="_blank" class="social-card reveal-up" style="--delay: 0.2s; --card-color: #53FC18">
+                    <div class="social-card-inner">
+                        <div class="social-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M1.333 0v24h5.338v-4.622L9.03 17.02l4.148 6.98h5.795l-6.576-10.89 6.12-8.487h-5.647l-6.2 8.85V0z"/></svg>
+                        </div>
+                        <div class="social-info">
+                            <h3>KICK</h3>
+                            <div class="social-profile-row">
+                                <img src="social-kick.jpg" alt="Dizci Kick" class="social-profile-img" onerror="this.style.display='none'">
+                                <span>Dizci</span>
+                            </div>
+                        </div>
+                        <div class="social-arrow">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Instagram - @dizciumut -->
+                <a href="https://instagram.com/dizciumut" target="_blank" class="social-card reveal-up" style="--delay: 0.25s; --card-color: #E4405F">
+                    <div class="social-card-inner">
+                        <div class="social-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 1 0 0-12.324zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405a1.441 1.441 0 1 1-2.882 0 1.441 1.441 0 0 1 2.882 0z"/></svg>
+                        </div>
+                        <div class="social-info">
+                            <h3>Instagram</h3>
+                            <div class="social-profile-row">
+                                <img src="social-instagram.jpg" alt="@dizciumut" class="social-profile-img" onerror="this.style.display='none'">
+                                <span>@dizciumut</span>
+                            </div>
+                        </div>
+                        <div class="social-arrow">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- YouTube - @dizciumut -->
+                <a href="https://youtube.com/@dizciumut" target="_blank" class="social-card reveal-up" style="--delay: 0.3s; --card-color: #FF0000">
+                    <div class="social-card-inner">
+                        <div class="social-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </div>
+                        <div class="social-info">
+                            <h3>YouTube</h3>
+                            <div class="social-profile-row">
+                                <img src="social-youtube.jpg" alt="@dizciumut" class="social-profile-img" onerror="this.style.display='none'">
+                                <span>@dizciumut</span>
+                            </div>
+                        </div>
+                        <div class="social-arrow">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- X (Twitter) - @dizciumut -->
+                <a href="https://twitter.com/dizciumut" target="_blank" class="social-card reveal-up" style="--delay: 0.35s; --card-color: #ffffff">
+                    <div class="social-card-inner">
+                        <div class="social-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </div>
+                        <div class="social-info">
+                            <h3>X</h3>
+                            <div class="social-profile-row">
+                                <img src="social-x.jpg" alt="@dizciumut" class="social-profile-img" onerror="this.style.display='none'">
+                                <span>@dizciumut</span>
+                            </div>
+                        </div>
+                        <div class="social-arrow">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- TikTok - @dizciumut -->
+                <a href="https://tiktok.com/@dizciumut" target="_blank" class="social-card reveal-up" style="--delay: 0.4s; --card-color: #00F2EA">
+                    <div class="social-card-inner">
+                        <div class="social-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+                        </div>
+                        <div class="social-info">
+                            <h3>TikTok</h3>
+                            <div class="social-profile-row">
+                                <img src="social-tiktok.jpg" alt="@dizciumut" class="social-profile-img" onerror="this.style.display='none'">
+                                <span>@dizciumut</span>
+                            </div>
+                        </div>
+                        <div class="social-arrow">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Discord - /dizci -->
+                <a href="https://discord.gg/dizci" target="_blank" class="social-card reveal-up" style="--delay: 0.45s; --card-color: #5865F2">
+                    <div class="social-card-inner">
+                        <div class="social-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.073.045 13.733 13.733 0 0 0-.655 1.306 18.268 18.268 0 0 0-5.487 0 12.36 12.36 0 0 0-.663-1.306.077.077 0 0 0-.073-.045 19.736 19.736 0 0 0-4.885 1.515.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.292a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+                        </div>
+                        <div class="social-info">
+                            <h3>Discord</h3>
+                            <div class="social-profile-row">
+                                <img src="social-discord.jpg" alt="Dizci Discord" class="social-profile-img" onerror="this.style.display='none'">
+                                <span>/dizci</span>
+                            </div>
+                        </div>
+                        <div class="social-arrow">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact / CTA Section -->
+
+    <!-- Contact / CTA Section -->
+    <section class="section contact" id="contact">
+        <div class="section-inner">
+            <div class="contact-content">
+                <span class="section-tag reveal-up">05 — İletişim</span>
+                <h2 class="contact-title reveal-up" style="--delay: 0.1s">
+                    Birlikte harika işler<br>
+                    yapmaya <span class="text-accent">hazır mısın?</span>
+                </h2>
+                <p class="contact-desc reveal-up" style="--delay: 0.2s">
+                    İş birliği, sponsorluk veya herhangi bir konu için benimle iletişime geçebilirsin.
+                </p>
+                <div class="contact-links reveal-up" style="--delay: 0.3s">
+                    <a href="mailto:iletisim@dizci.com" class="contact-link-item">
+                        <span class="contact-link-icon">✉️</span>
+                        <span>iletisim@dizci.com</span>
+                    </a>
+                    <a href="https://discord.gg/dizci" target="_blank" class="contact-link-item">
+                        <span class="contact-link-icon">💬</span>
+                        <span>Discord Sunucusu</span>
+                    </a>
+                </div>
+                <div class="contact-cta reveal-up" style="--delay: 0.4s">
+                    <a href="https://discord.gg/dizci" target="_blank" class="btn btn-primary btn-large">
+                        <span class="btn-text">Discord'a Katıl</span>
+                        <span class="btn-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="logo-text">DI<span class="logo-accent">Z</span>CI</span>
+                    <p>Dızcı Umut'a dair her şey.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="https://kick.com/dizci" target="_blank">Kick</a>
+                    <a href="https://discord.gg/dizci" target="_blank">Discord</a>
+                    <a href="https://youtube.com/@dizci" target="_blank">YouTube</a>
+                    <a href="https://twitter.com/dizci" target="_blank">X</a>
+                    <a href="https://instagram.com/dizci" target="_blank">Instagram</a>
+                    <a href="https://tiktok.com/@dizci" target="_blank">TikTok</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Dızcı. Tüm hakları saklıdır.</span>
+                <span class="footer-credit">dizci.com</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
